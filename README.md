@@ -151,17 +151,21 @@ streamlit run app.py
 
 ---
 
+---
+
 ## Author
 
 **Mansi Bagal**
 
-Computer Science Engineering Student  
-MIT World Peace University
+Computer Science Engineering Student at MIT World Peace University with an interest in Full-Stack Development, Artificial Intelligence, and Software Engineering. Passionate about building practical AI-powered applications and continuously learning modern technologies.
 
-GitHub: https://github.com/Mansibagal-20
+**GitHub:** https://github.com/Mansibagal-20
 
-LinkedIn: https://www.linkedin.com/in/mansi-bagal/
+**LinkedIn:** https://www.linkedin.com/in/mansi-bagal-13b380224/
 
+---
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
 ---
 
 ## License
