@@ -11,6 +11,13 @@ MANIFEST_FILES = [
     "build.gradle", "Dockerfile", "docker-compose.yml", "docker-compose.yaml",
     "Gemfile", "go.mod", "Cargo.toml",
 ]
+_MANIFEST_BY_LOWERCASE = {name.lower(): name for name in MANIFEST_FILES}
+
+
+def manifest_name(filename: str):
+    """Return the MANIFEST_FILES name that filename matches in any case, or None."""
+    return _MANIFEST_BY_LOWERCASE.get(filename.lower())
+
 
 FRAMEWORK_SIGNATURES = {
     "react": "React", "next": "Next.js", "vue": "Vue.js", "angular": "Angular",
@@ -59,8 +66,8 @@ def detect_technologies(root_dir: str, file_paths: list) -> dict:
     has_docker = False
 
     for p in file_paths:
-        base = os.path.basename(p)
-        if base not in MANIFEST_FILES:
+        base = manifest_name(os.path.basename(p))
+        if base is None:
             continue
         full_path = os.path.join(root_dir, p)
         manifests_found.append(p)

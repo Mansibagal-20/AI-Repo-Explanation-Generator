@@ -9,7 +9,7 @@ import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from .tech_detector import MANIFEST_FILES
+from .tech_detector import manifest_name
 
 # Folders we never want to analyse
 IGNORE_DIRS = {
@@ -116,7 +116,7 @@ def extract_repository(zip_bytes: bytes, workdir: str) -> ProjectInventory:
             is_env_file = fname.lower().startswith(".env")
             included = ext in LANGUAGE_BY_EXT or is_env_file or fname.lower() in (
                 "dockerfile", "makefile", "readme", "readme.md"
-            ) or fname in MANIFEST_FILES  # the tech detector needs every manifest it can read
+            ) or manifest_name(fname) is not None  # the tech detector needs every manifest it can read
             files.append(FileRecord(
                 path=rel_path,
                 extension=ext or fname,
