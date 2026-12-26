@@ -1,0 +1,45 @@
+repo,technology,detector_label,declared_in,declared_as,note,approved
+StudentRegistrar,React,React,frontend/package.json,react,,yes
+StudentRegistrar,React Router,,frontend/package.json,react-router-dom,,yes
+StudentRegistrar,Recharts,,frontend/package.json,recharts,,yes
+StudentRegistrar,Vite,,frontend/package.json,vite,,yes
+StudentRegistrar,Oxlint,,frontend/package.json,oxlint,,yes
+StudentRegistrar,ASP.NET Core,,backend/StudentManagementApi.csproj,Microsoft.NET.Sdk.Web,,yes
+StudentRegistrar,Entity Framework Core,,backend/StudentManagementApi.csproj,Microsoft.EntityFrameworkCore.Design,,yes
+StudentRegistrar,SQLite,,backend/StudentManagementApi.csproj,Microsoft.EntityFrameworkCore.Sqlite,,yes
+StudentRegistrar,JWT auth,JWT auth,backend/StudentManagementApi.csproj,Microsoft.AspNetCore.Authentication.JwtBearer,,yes
+StudentRegistrar,Swagger,,backend/StudentManagementApi.csproj,Swashbuckle.AspNetCore,,yes
+StudentRegistrar,bcrypt,bcrypt (password hashing),backend/StudentManagementApi.csproj,BCrypt.Net-Next,,yes
+StudentRegistrar,npm,npm/yarn (Node.js),frontend/package.json,,package manager,yes
+StudentRegistrar,NuGet,,backend/StudentManagementApi.csproj,PackageReference,package manager,yes
+placement-management-system,FlatLaf,,pom.xml,flatlaf,,yes
+placement-management-system,H2,,pom.xml,com.h2database,,yes
+placement-management-system,MySQL,MySQL client,pom.xml,mysql-connector-j,optional database; H2 is the default,yes
+placement-management-system,JUnit 5,,pom.xml,junit-jupiter,tests only,yes
+placement-management-system,Maven,Maven/Gradle (Java),pom.xml,,package manager,yes
+healthcare-readmission-dashboard,Streamlit,Streamlit,requirements.txt,streamlit,,yes
+healthcare-readmission-dashboard,scikit-learn,,requirements.txt,scikit-learn,,yes
+healthcare-readmission-dashboard,pandas,,requirements.txt,pandas,,yes
+healthcare-readmission-dashboard,NumPy,,requirements.txt,numpy,,yes
+healthcare-readmission-dashboard,Altair,,requirements.txt,altair,,yes
+healthcare-readmission-dashboard,joblib,,requirements.txt,joblib,,yes
+healthcare-readmission-dashboard,bcrypt,bcrypt (password hashing),requirements.txt,bcrypt,,yes
+healthcare-readmission-dashboard,pytest,pytest (testing),requirements.txt,pytest,tests only,yes
+healthcare-readmission-dashboard,pip,pip (Python),requirements.txt,,package manager,yes
+Real-Time-Reddit-Analytics,Streamlit,Streamlit,Requirements.txt,streamlit,,yes
+Real-Time-Reddit-Analytics,streamlit-autorefresh,,Requirements.txt,streamlit-autorefresh,,yes
+Real-Time-Reddit-Analytics,PySpark,,Requirements.txt,pyspark,,yes
+Real-Time-Reddit-Analytics,pandas,,Requirements.txt,pandas,,yes
+Real-Time-Reddit-Analytics,Altair,,Requirements.txt,altair,,yes
+Real-Time-Reddit-Analytics,Requests,,Requirements.txt,requests,,yes
+Real-Time-Reddit-Analytics,pip,pip (Python),Requirements.txt,,package manager,yes
+Buss_pass_generation_system-,Flask,Flask,requirements.txt,Flask,,yes
+Buss_pass_generation_system-,SQLAlchemy,SQLAlchemy (SQL ORM),requirements.txt,Flask-SQLAlchemy,declared through its Flask extension,yes
+Buss_pass_generation_system-,bcrypt,bcrypt (password hashing),requirements.txt,Flask-Bcrypt,declared through its Flask extension,yes
+Buss_pass_generation_system-,Flask-WTF,,requirements.txt,Flask-WTF,,yes
+Buss_pass_generation_system-,Flask-Migrate,,requirements.txt,Flask-Migrate,,yes
+Buss_pass_generation_system-,Flask-Login,,requirements.txt,Flask-Login,declared but no use found in code,yes
+Buss_pass_generation_system-,python-barcode,,requirements.txt,python-barcode,,yes
+Buss_pass_generation_system-,Pillow,,requirements.txt,Pillow,not imported directly; python-barcode's ImageWriter needs it,yes
+Buss_pass_generation_system-,pyzbar,,requirements.txt,pyzbar,declared but no use found in code,yes
+Buss_pass_generation_system-,pip,pip (Python),requirements.txt,,package manager,yes

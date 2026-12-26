@@ -74,6 +74,13 @@ repo_explainer/
 │   ├── secrets.py
 │   └── packager.py
 │
+├── evals/
+│   ├── score.py
+│   ├── labels.csv
+│   ├── tricky.py
+│   ├── tricky_names.json
+│   └── test_score.py
+│
 ├── .streamlit/
 ├── requirements.txt
 ├── README.md
@@ -137,6 +144,33 @@ streamlit run app.py
 3. Analyse the repository.
 4. Generate AI-powered documentation.
 5. Download the generated report.
+
+---
+
+## Technology Detection Accuracy
+
+I tested the technology detector on 5 of my own repositories, using a hand-checked list of 44 technologies declared in their dependency files.
+
+| | Before | After |
+|---|---|---|
+| Found, of the 16 technologies the detector has a signature for | 2 | **14** |
+| Found, of all 44 | 2 | **14** |
+
+Two fixes made the difference: dependency files such as `requirements.txt` and `pom.xml` were being filtered out before the detector saw them, and file names are now matched in any case.
+
+**Known limits**
+
+- **28 of the 44 technologies have no signature**, so they can never be detected. Examples: pandas, PySpark, scikit-learn, ASP.NET Core.
+- **All 15 tricky names are detected wrongly.** The detector looks for keywords anywhere in the text, so `preact` is reported as React and `i18next` as Next.js. These names were chosen to be hard, so they show the weakness, not how often it happens.
+- The 2 remaining misses are both declared in a `.csproj` file, which the detector does not read.
+
+Run the tests (no API key needed):
+
+```bash
+python evals/score.py --clone
+python evals/score.py
+python evals/tricky.py
+```
 
 ---
 

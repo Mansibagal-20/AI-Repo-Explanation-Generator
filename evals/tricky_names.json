@@ -1,0 +1,35 @@
+[
+  {"group": "different product", "name": "preact", "file": "package.json", "text": "{\"dependencies\": {\"preact\": \"^10.0.0\"}}", "correct": [], "why": "a separate library from React"},
+  {"group": "different product", "name": "i18next", "file": "package.json", "text": "{\"dependencies\": {\"i18next\": \"^23.0.0\"}}", "correct": [], "why": "translation library"},
+  {"group": "different product", "name": "openpgp", "file": "package.json", "text": "{\"dependencies\": {\"openpgp\": \"^5.0.0\"}}", "correct": [], "why": "encryption library"},
+  {"group": "different product", "name": "prismarine-chunk", "file": "package.json", "text": "{\"dependencies\": {\"prismarine-chunk\": \"^1.0.0\"}}", "correct": [], "why": "Minecraft library"},
+  {"group": "different product", "name": "astro-expressive-code", "file": "package.json", "text": "{\"dependencies\": {\"astro-expressive-code\": \"^0.35.0\"}}", "correct": [], "why": "code block styling"},
+  {"group": "different product", "name": "nextcord", "file": "requirements.txt", "text": "nextcord\n", "correct": [], "why": "Discord bot library"},
+  {"group": "different product", "name": "reactivex", "file": "requirements.txt", "text": "reactivex\n", "correct": [], "why": "Python event-stream library"},
+  {"group": "different product", "name": "python-gnupg", "file": "requirements.txt", "text": "python-gnupg\n", "correct": [], "why": "encryption library"},
+  {"group": "different product", "name": "openai-whisper", "file": "requirements.txt", "text": "openai-whisper\n", "correct": [], "why": "speech model that runs locally, not the API"},
+  {"group": "different product", "name": "reactor-core", "file": "pom.xml", "text": "<project><dependencies><dependency><groupId>io.projectreactor</groupId><artifactId>reactor-core</artifactId></dependency></dependencies></project>", "correct": [], "why": "Java event-stream library"},
+
+  {"group": "add-on only", "name": "vuex", "file": "package.json", "text": "{\"dependencies\": {\"vuex\": \"^4.0.0\"}}", "correct": [], "why": "add-on for Vue; Vue itself is not declared"},
+  {"group": "add-on only", "name": "@testing-library/jest-dom", "file": "package.json", "text": "{\"devDependencies\": {\"@testing-library/jest-dom\": \"^6.0.0\"}}", "correct": [], "why": "also used with Vitest; Jest itself is not declared"},
+
+  {"group": "not a dependency", "name": "word in description", "file": "package.json", "text": "{\"description\": \"Evaluates math expressions\", \"dependencies\": {}}", "correct": [], "why": "plain English"},
+  {"group": "not a dependency", "name": "commented-out line", "file": "requirements.txt", "text": "# flask==2.0 (removed)\nnumpy\n", "correct": [], "why": "commented out"},
+  {"group": "not a dependency", "name": "vc_redist installer", "file": "Dockerfile", "text": "FROM mcr.microsoft.com/windows/servercore:ltsc2022\nRUN vc_redist.x64.exe /install /quiet\n", "correct": [], "why": "Visual C++ installer"},
+
+  {"group": "must stay found", "name": "react", "file": "package.json", "text": "{\"dependencies\": {\"react\": \"^19.0.0\"}}", "correct": ["React"], "why": "exact name"},
+  {"group": "must stay found", "name": "next", "file": "package.json", "text": "{\"dependencies\": {\"next\": \"^15.0.0\"}}", "correct": ["Next.js"], "why": "exact name"},
+  {"group": "must stay found", "name": "vue", "file": "package.json", "text": "{\"dependencies\": {\"vue\": \"^3.0.0\"}}", "correct": ["Vue.js"], "why": "exact name"},
+  {"group": "must stay found", "name": "pg", "file": "package.json", "text": "{\"dependencies\": {\"pg\": \"^8.0.0\"}}", "correct": ["PostgreSQL client"], "why": "exact name"},
+  {"group": "must stay found", "name": "jest", "file": "package.json", "text": "{\"devDependencies\": {\"jest\": \"^29.0.0\"}}", "correct": ["Jest (testing)"], "why": "exact name"},
+  {"group": "must stay found", "name": "@angular/core", "file": "package.json", "text": "{\"dependencies\": {\"@angular/core\": \"^18.0.0\"}}", "correct": ["Angular"], "why": "Angular's real package name"},
+  {"group": "must stay found", "name": "@prisma/client", "file": "package.json", "text": "{\"dependencies\": {\"@prisma/client\": \"^5.0.0\"}}", "correct": ["Prisma (ORM)"], "why": "Prisma's real package name"},
+  {"group": "must stay found", "name": "bcryptjs", "file": "package.json", "text": "{\"dependencies\": {\"bcryptjs\": \"^2.4.3\"}}", "correct": ["bcrypt (password hashing)"], "why": "bcrypt in plain JavaScript"},
+  {"group": "must stay found", "name": "mysql2", "file": "package.json", "text": "{\"dependencies\": {\"mysql2\": \"^3.0.0\"}}", "correct": ["MySQL client"], "why": "common MySQL client"},
+  {"group": "must stay found", "name": "psycopg2-binary", "file": "requirements.txt", "text": "psycopg2-binary\n", "correct": ["PostgreSQL client"], "why": "common PostgreSQL client"},
+  {"group": "must stay found", "name": "SQLAlchemy[asyncio]>=2.0", "file": "requirements.txt", "text": "SQLAlchemy[asyncio]>=2.0\n", "correct": ["SQLAlchemy (SQL ORM)"], "why": "name with extras and a version"},
+  {"group": "must stay found", "name": "Flask-SQLAlchemy", "file": "requirements.txt", "text": "Flask\nFlask-SQLAlchemy\n", "correct": ["Flask", "SQLAlchemy (SQL ORM)"], "why": "counted in labels.csv (bus pass)"},
+  {"group": "must stay found", "name": "Flask-Bcrypt", "file": "requirements.txt", "text": "Flask\nFlask-Bcrypt\n", "correct": ["Flask", "bcrypt (password hashing)"], "why": "counted in labels.csv (bus pass)"},
+  {"group": "must stay found", "name": "mysql-connector-j", "file": "pom.xml", "text": "<project><dependencies><dependency><groupId>com.mysql</groupId><artifactId>mysql-connector-j</artifactId></dependency></dependencies></project>", "correct": ["MySQL client"], "why": "counted in labels.csv (placement)"},
+  {"group": "must stay found", "name": "spring-boot-starter-web", "file": "pom.xml", "text": "<project><dependencies><dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency></dependencies></project>", "correct": ["Spring Boot"], "why": "Spring Boot's real package name"}
+]
